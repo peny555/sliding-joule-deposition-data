@@ -1,0 +1,18 @@
+{
+  "Tsol_K": 1878,
+  "Tliq_K": 1928,
+  "L_Jkg": 290000,
+  "Tcu_K": 1357.95,
+  "Ti_kgm3": 4428,
+  "Cu_kgm3": 8930,
+  "Cu_Cp_JkgK": 385,
+  "Cu_k_WmK": 400,
+  "Cu_sigma_Sm": 59980000,
+  "Vmax_V": 10,
+  "Imax_A": 1020,
+  "Pmax_W": 10200,
+  "T0_K": 300,
+  "Ti_threshold_K": 2600,
+  "Copper_resistivity_coefficient_per_K": 0.0039,
+  "Ti_rho_max_ohm_m": 1.921e-06
+}

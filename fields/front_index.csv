@@ -1,0 +1,3 @@
+level,case_X,case_Y,frames,cells_saved_per_arm,hot_union_per_arm,max_excluded_K,bytes
+axial,ax_X800L,ax_Y800P,49,344421,221635,1737.9590542502071,8865665
+depth,dz_X800L,dz_Y800P,49,742476,434059,1836.817102880645,17941899
